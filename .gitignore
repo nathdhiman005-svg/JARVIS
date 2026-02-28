@@ -1,0 +1,68 @@
+# ===========================
+# Python
+# ===========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# ===========================
+# Virtual Environment
+# ===========================
+venv/
+.venv/
+env/
+
+# ===========================
+# IDE / Editor
+# ===========================
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ===========================
+# Environment & Secrets
+# ===========================
+apis.env
+.env
+
+# ===========================
+# Vosk Speech Model (large binary, users download separately)
+# ===========================
+vosk-model-small-en-us-0.15/
+
+# ===========================
+# Cache Files (machine-specific, rebuilt at runtime)
+# ===========================
+data/*.json
+
+# ===========================
+# Audio Assets (optional, user-provided)
+# ===========================
+assets/feedback.wav
+
+# ===========================
+# Screenshots & Temp Files
+# ===========================
+snip_full.png
+snip_region.png
+temp_song.wav
+
+# ===========================
+# OS Generated
+# ===========================
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# ===========================
+# Crash Data
+# ===========================
+.crashdata/
+
+# ===========================
+# Misc
+# ===========================
+settings.ini
